@@ -1,0 +1,66 @@
+/* --- Estilos base --- */
+:root {
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --text: #0f172a;
+  --muted: #64748b;
+  --brand: #2563eb;
+  --brand-700: #1d4ed8;
+  --border: #e2e8f0;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font: 16px/1.5 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+  color: var(--text);
+  background: var(--bg);
+}
+
+/* --- Layout --- */
+.container { max-width: 960px; margin: 2rem auto; padding: 0 1rem; }
+.header, .footer {
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--border);
+  background: var(--card);
+}
+.footer { border-top: 1px solid var(--border); border-bottom: none; text-align: center; color: var(--muted); }
+
+h1, h2 { margin: 0; font-weight: 700; }
+h2.title { margin: 1rem 0 1.25rem; text-align: center; }
+
+/* --- Enlaces --- */
+a { color: var(--brand); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* --- Panel “card” --- */
+.panel {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.25rem;
+  box-shadow: 0 1px 2px rgba(0,0,0,.05);
+}
+
+/* --- Lista de productos --- */
+.products { list-style: none; padding: 0; margin: .5rem 0 0; }
+.product-item {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: .75rem 1rem; border: 1px solid var(--border); border-radius: 12px;
+  background: #fff; margin-bottom: .75rem; transition: transform .06s ease, box-shadow .1s ease;
+}
+.product-item:hover { transform: translateY(-1px); box-shadow: 0 3px 10px rgba(0,0,0,.06); }
+.product-meta { color: var(--muted); font-size: .95rem; }
+
+/* --- Botón simple --- */
+.btn {
+  display: inline-block; padding: .5rem .9rem; border-radius: 10px;
+  background: var(--brand); color: #fff; border: 1px solid var(--brand-700);
+}
+.btn:hover { background: var(--brand-700); text-decoration: none; }
+
+/* --- Detalle --- */
+.product-show h2 { margin-bottom: .25rem; }
+.kv { margin: .25rem 0; }
+.kv strong { display: inline-block; width: 90px; color: var(--muted); }
